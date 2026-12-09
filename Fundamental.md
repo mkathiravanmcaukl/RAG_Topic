@@ -27,3 +27,6 @@ This is where the LLM uses the retrieved context.
  - Generate the final response with citations
  - If context is insufficient apply additional steps such as memory, reranking or filters
 
+
+<img width="800" height="1000" alt="1796628020182" src="https://github.com/user-attachments/assets/54a7cf7f-1f5e-435a-93c9-2fb181cae4b9" />
+
