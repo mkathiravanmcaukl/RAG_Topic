@@ -45,3 +45,8 @@ This is where the LLM uses the retrieved context.
 
   - Dense numerical representation or vector representation of a word or a sentence or document or a book.
   - So, we convert text into numbers (vectors) that represent meaning and understand context.
+
+### What is Vector DB?
+
+- A specialized Database that stores vector embeddings.
+- It finds the most relevant information based on meaning, not exact keywords. This is critical for natural language search, documents, FAQs and knowledge bases
