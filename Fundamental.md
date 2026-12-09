@@ -40,3 +40,8 @@ This is where the LLM uses the retrieved context.
     - Better Accuracy
     - Works within token limits
     - Retrieve the info faster
+ 
+ ### What is Embedding?
+
+  - Dense numerical representation or vector representation of a word or a sentence or document or a book.
+  - So, we convert text into numbers (vectors) that represent meaning and understand context.
