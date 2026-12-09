@@ -2,7 +2,7 @@ How does RAG actually work behind the scenes, from raw documents to AI-generated
 
 There are **3 key stages** to understand
 
-**1**. Data Preparation (Before a query arrives)
+**1**. **Data Preparation (Before a query arrives)**
  This is where the knowledge base is built
 
  - Collect documents, PDFs and web content
@@ -10,3 +10,20 @@ There are **3 key stages** to understand
  - Convert text into vectors using an embedding model
  - Store the vectors in a vector database
  - Make the indexed knowledge ready for search
+
+**2**. **Retrieval (When a user asks a question)**
+Now the system find the most relevant information
+
+ - Convert the user query into an embedding
+ - Search the vector database for similar content
+ - Retrieve the top matching chunks
+ - Pass the relevant to context to the LLM.
+
+**3**. **Generation (Creating the final answer)**
+This is where the LLM uses the retrieved context.
+
+ - Combine the system prompt, user query and retrieved context
+ - Check whether enough context is available
+ - Generate the final response with citations
+ - If context is insufficient apply additional steps such as memory, reranking or filters
+
