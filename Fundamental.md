@@ -30,3 +30,13 @@ This is where the LLM uses the retrieved context.
 
 <img width="800" height="1000" alt="1796628020182" src="https://github.com/user-attachments/assets/54a7cf7f-1f5e-435a-93c9-2fb181cae4b9" />
 
+### What is Chunking?
+
+- We split documents into smaller, meaningful pieces.
+
+  #### Why chunk is important?
+
+    - Easier to serach
+    - Better Accuracy
+    - Works within token limits
+    - Retrieve the info faster
