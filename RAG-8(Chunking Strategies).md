@@ -26,3 +26,21 @@
      Keeps meaning together
    CONS:
       Needs structured input
+
+### 4) Semantic Chunking:
+   -> Group sentences that mean similar things.
+   -> Read sentences and group ones that talk about the same topic. When the topic shifts, start a new chunk - like chapter breaks in a story.
+
+   PROS:
+     Topic-coherent chunks
+   CONS:
+      Needs embeddings + compute
+
+ ### 5) Query-aware chunking:
+    -> Chunk differently based on the question being asked.
+    -> If someone asks about pricing. pull tight chunks around money sections. If they ask about history, pull broader chunks. The query shapes the cut.
+
+    PROS:
+     Highly releavant answers
+    CONS:
+     Must re-chunk per query
