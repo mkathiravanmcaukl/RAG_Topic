@@ -74,3 +74,22 @@
 
   CONS:
    Most complexity + costly
+
+
+So based on the above strategies the summary as below
+
+Fixed Size -> Equal slices, ignore meaning
+
+Recursive -> zoom in until it fits
+
+Document based -> follow the structure
+
+Semantic -> group by meaning
+
+Query-aware -> shaped by the question
+
+Metadata-aware -> add sticky labels
+
+LLM-based - AI decides where to cut
+
+Agentic - AI picks the strategy + adapts
