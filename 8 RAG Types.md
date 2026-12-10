@@ -34,3 +34,40 @@
 
  Great for:
  Complex queries with relationships
+
+ ### Type 5: Hybrid RAG
+  Combine multiple search methods
+
+  -> keyword search (BM25)
+  -> Semantic search (embedding)
+
+  Result: 
+   More accurate retrieval
+
+ ### Type 6: Adaptive RAG
+    Chooses the best strategy depending on the question
+
+ -> Not all queries are same
+ -> System adapts dynamically
+
+    Think:
+     Smart decision making RAG
+
+ ### Type 7: Multimodal RAG
+     Works with text + images + PDFs + more
+
+ -> Not limited to text
+ -> Can retrieve from multiple formats
+
+  Useful for:
+   Documents, diagrams, videos
+
+   ### Type 8: Agentic RAG
+    RAG + AI agents that plan and act
+
+    -> AI doesn't just retrieve
+    -> It decides steps, tools and actions
+
+    Think:
+      RAG + reasoning + actions
+      
