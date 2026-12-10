@@ -40,16 +40,27 @@
     -> Chunk differently based on the question being asked.
     -> If someone asks about pricing. pull tight chunks around money sections. If they ask about history, pull broader chunks. The query shapes the cut.
 
-    PROS:
+  PROS:
      Highly releavant answers
-    CONS:
+  CONS:
      Must re-chunk per query
 
 ### 6) Metadata-aware chunking:
    -> Attach labels- author, date, section - to every chunk.
    -> Every chunk carries a sticky note: who wrote it, when , which page, what section. Now the AI can filter("Only show me 2024 chunks")
 
-   PROS:
+  PROS:
     Filter+search precisely
-   CONS:
+    
+  CONS:
     Extra setup work
+
+### 7) LLM-based chunking:
+    -> Let an AI decide where to cut.
+    -> Hand the document to an LLM and ask: "Split this into meaningful chunks". It reads, understands, and decides - like an editor reviewing a draft
+
+  PROS:
+    Human-like judgement
+    
+  CONS:
+    Expensive + slow
