@@ -11,3 +11,18 @@
 ### 2) Recursive Chunking:
   -> Try big splits first. Then smaller. Then smaller
   -> Try splitting by paragraph first. Too big? Try sentences. Still too big? Try words. It keeps zooming in until pieces fit
+
+  PROS:
+   Respects natural boundaries
+  Cons:
+    A bit slower than fixed.
+
+### 3) Document-based chunking:
+   -> Follow the document's own structure
+   -> Use the document's build-in structure- heading in a Word doc, functions in code, slides in a deck. Each section becomes one chunk.
+   -> It will split the chunk based on the document structure weather it is paragraph or sentence
+
+   PROS:
+     Keeps meaning together
+   CONS:
+      Needs structured input
