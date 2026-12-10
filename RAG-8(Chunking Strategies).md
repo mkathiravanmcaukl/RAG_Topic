@@ -56,11 +56,21 @@
     Extra setup work
 
 ### 7) LLM-based chunking:
-    -> Let an AI decide where to cut.
-    -> Hand the document to an LLM and ask: "Split this into meaningful chunks". It reads, understands, and decides - like an editor reviewing a draft
+  -> Let an AI decide where to cut.
+  -> Hand the document to an LLM and ask: "Split this into meaningful chunks". It reads, understands, and decides - like an editor reviewing a draft
 
   PROS:
     Human-like judgement
     
   CONS:
     Expensive + slow
+
+ ### 8) Agentic Chunking:
+  -> An AI agent decides the strategy, then chunks
+  -> An Agent looks at the document, picks the best chunking method, tries it, checks the result, and adjust -like a chef tasting and re-seasoning.
+
+  PROS:
+   Adaptive + smartest results
+
+  CONS:
+   Most complexity + costly
